@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> RayBoard-Interaactive White board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!--Main Workshop-->
+
+    <main>
+
+        <div class="canvas-container">
+            <canvas id="board"> </canvas>
+
+        </div>
+
+        <div class="history-controls">
+
+            <button id="undo" title="Undo" aria-label="Undo"> < </button>
+            <button id="redo" title="Redo" aria-label="Redo"> > </button>
+            <button id="download" title="Download" aria-label="Download"> ↓ </button>
+        </div>
+
+        <div class="bottom-controls">
+
+            <div class="tool-panel">
+
+                <button id="move" title="Move" aria-label="Move"> ⌖</button>
+                <button id="pen" title="Pen" aria-label="Pen">✎</button>
+                <button id="eraser" title="Eraser" aria-label="Eraser">▱</button>
+                <button id="highlighter" title="Highlighter" aria-label="Highlighter">▰</button>
+                <button id="text" title="Text" aria-label="Text">T</button>
+                <button id="rectangle" title="Rectangle" aria-label="Rectangle">□</button>
+                <button id="circle" title="Circle" aria-label="Circle">○</button>
+                <button id="hand" title="Hand Tool" aria-label="Hand Tool"> ✋</button>
+                   
+               
+                
+            </div>
+
+            <div class="settings-panel">
+                <input type="color" id="colorPicker" value="#000000"
+                title="Drawing Color">
+
+                <label for="brushSize" title="Brush Size"> Size</label>
+                <input type="range" id="brushSize" min="1" max="50" value="3">
+                <span id="sizeValue">3</span>
+
+                <button id="grid" title="Toggle Grid" aria-label="Toggle Grid">▦</button>
+
+                <input type="color" id="backgroundColor" value="#ffffff"
+                title="Background Color">
+
+                <button id="delete" title="Delete Selected" aria-label="Delete Selected">▤</button>
+                <button id="clear" title="Clear Board" aria-label="Clear Board">⌫</button>
+            </div>
+
+        </div>
+
+        <div class="zoom-controls">
+            <button id="zoomIn" title="Zoom In" aria-label="Zoom In">+</button>
+            
+            <span id="zoomLevel"> 100%</span>
+
+            <button id="zoomOut" title="Zoom Out" aria-label="Zoom Out">-</button>
+
+             <button id="resetZoom" title="Reset Zoom" aria-label="Reset Zoom">+</button>
+        </div>
+
+        </main>
+
+        <script src="script.js"></script>
+
+</body>
+</html>
+
+            
