@@ -34,5 +34,5 @@ While building RayBoard, I tried to understand how JavaScript works with the HTM
 
 I want to be honest that I used AI to help me with some parts of the JavaScript code. Since I am still learning JavaScript, I sometimes needed help understanding functions, fixing errors and implementing certain features.
 
-However, I worked through the code, added features, tested them and learned how the different parts work. I am still improving my JavaScript skills through projects like this.
+However, I worked through the code, added features, tested them and learned how the different parts work. I am still improving my JavaScript skills through projects like this. The last thing is that,  some emoji are imported from AI which are used in the icons of tools.
 
